@@ -31,7 +31,7 @@ function login(){
     if(acno in localStorage){
         accDetails= JSON.parse(localStorage.getItem(acno))
         if(pswd == accDetails.pswd){
-            alert('Login successfull')
+            alert('Login successful')
             window.location="./home.html"
         }
         else{
